@@ -1,8 +1,8 @@
 # GS-Base
 GS-Base is a high‑performance desktop database adaptable to a wide range of data‑management tasks — from photo and multimedia albums, disk archives, and inventory lists to large, complex databases linking multiple tables.
 
-![Store any type of data and display it in configurable, synchronized view panes.](https://citadel5.com/images/gsb21_scr2.png)
-![Analyze your data using pivot tables containing up to 256 millions of rows and 16,384 columns.](https://citadel5.com/images/gsb20_scr2.png)
+![Store any type of data and display it in configurable, synchronized view panes.](https://citadel5.com/images/gsb23_scr2.png)
+![Analyze your data using pivot tables containing up to 256 millions of rows and 16,384 columns.](https://citadel5.com/images/gsb23_scr1.png)
 
 ## 🚀 Key Features
 
